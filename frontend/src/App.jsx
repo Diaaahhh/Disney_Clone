@@ -1,12 +1,11 @@
 import './App.css'
-
+import Header from './Components/Header'
+import logo from '../src/assets/images/logo.png'
 function App() {
 
   return (
     <>
-      <h1 class="text-3xl font-bold underline">
-    Hello world!
-  </h1>
+      <img src={logo} alt="Disney logo"/>
     </>
   )
 }
